@@ -2,7 +2,10 @@
 
 Big-letter album covers (two giant letters, artist + title bottom-left), 3000×3000 PNG, ready for distributors.
 
-## Use
+## Automatic (recommended)
+Add a line `,,,Artist,Title,` to `covers.csv` (or let the daily job read the site catalogue via the repo variable `CATALOGUE_URL`). GitHub Actions picks unused letters + colours and commits the PNG to `covers/`.
+
+## Manual
 
 ```bash
 pip install pillow numpy
